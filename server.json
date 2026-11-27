@@ -3,11 +3,12 @@
   "name": "io.github.theluckystrike/snow-depth-snowpack-snotel-mcp",
   "title": "Snow Depth and Snowpack (SNOTEL) MCP",
   "description": "SNOTEL snow depth, snowpack and percent of median for western US mountain sites, from USDA NRCS.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/snow-depth-snowpack-snotel-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/snow-depth-snowpack-snotel-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
